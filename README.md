@@ -6,10 +6,8 @@ For three years I led iOS at [Astopia](https://apps.apple.com/us/app/astopia-hor
 
 ## Featured
 
-| | |
-|---|---|
-| [**RepoExplorer**](https://github.com/kaanyeyrek/RepoExplorer) | SwiftUI GitHub client for iOS 17: `@Observable` MVVM, actor-isolated disk cache, offline-first, per-feature rate-limit handling, cancellation-safe pagination, zero dependencies, 21 Swift Testing tests. The README documents every architecture decision. |
-| [**Astopia**](https://apps.apple.com/us/app/astopia-horoscope-astrology/id6444556814) | The production app: WidgetKit target with 9 widgets and a Live Activity, SSE streaming client behind an LLM chat product, in-house Keychain package, two-week release cadence. |
+- [**RepoExplorer**](https://github.com/kaanyeyrek/RepoExplorer) — SwiftUI GitHub client for iOS 17: `@Observable` MVVM, actor-isolated disk cache, offline-first, per-feature rate-limit handling, cancellation-safe pagination, zero dependencies, 21 Swift Testing tests. The README documents every architecture decision.
+- [**Astopia**](https://apps.apple.com/us/app/astopia-horoscope-astrology/id6444556814) — the production app: WidgetKit target with 9 widgets and a Live Activity, SSE streaming client behind an LLM chat product, in-house Keychain package, two-week release cadence.
 
 ## Stack
 
