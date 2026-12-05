@@ -2,7 +2,7 @@
 
 **Senior iOS Developer** · Swift, SwiftUI, UIKit · İzmir, Türkiye · open to remote, hybrid and relocation
 
-From May 2023 to July 2026 I led iOS at [Astopia](https://apps.apple.com/us/app/astopia-horoscope-astrology/id6444556814), a consumer subscription app with 1M+ total users and a 4.7/5 rating across 9 storefronts. I owned the platform end to end: architecture (a 211-file monolith reorganized into 18 feature-based modules), payments (StoreKit 2, RevenueCat, server-driven paywalls), release engineering (Fastlane + GitHub Actions, 85+ App Store versions) and stability (crash-free users 73% → ~99%). Since then I have been working SwiftUI-first on my own app and open-source Swift code.
+From May 2023 to July 2026 I led iOS at [Astopia](https://apps.apple.com/us/app/astopia-horoscope-astrology/id6444556814), a consumer subscription app with 1M+ total users and a 4.7/5 rating across 9 storefronts. I owned the platform end to end: architecture (a 211-file monolith reorganized into 18 feature-based modules), payments (StoreKit 2, RevenueCat, Adapty, server-driven paywalls), release engineering (Fastlane + GitHub Actions, 85+ App Store versions) and stability (crash-free users 73% → ~99%). Since then I have been working SwiftUI-first on my own app and open-source Swift code.
 
 ## Featured
 
@@ -13,7 +13,7 @@ From May 2023 to July 2026 I led iOS at [Astopia](https://apps.apple.com/us/app/
 
 ## Stack
 
-Swift · SwiftUI · UIKit · Swift Concurrency · MVVM · Swift Package Manager · StoreKit 2 · RevenueCat · XCTest · Swift Testing · XCUITest · Instruments · Fastlane · GitHub Actions · Firebase · Core Data · Realm · Claude Code
+Swift · SwiftUI · UIKit · Swift Concurrency · MVVM · Swift Package Manager · StoreKit 2 · RevenueCat · Adapty · XCTest · Swift Testing · XCUITest · Instruments · Fastlane · GitHub Actions · Firebase · Core Data · Realm · Claude Code
 
 ## Elsewhere
 
